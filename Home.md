@@ -2,5 +2,5 @@ Welcome to the BearBot wiki!
 ####Database section
 Property | Explanation | Notes
 -------- | ----------- | -----
-localhost | to be filled | to be filled
-port | to be filled | to be filled 
+host | Points to WildBeast's database, localhost by default. | to be filled
+port | Identifies a specific process or a type of network service. | to be filled 
